@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Channel Listing Generator</title>
+    <link rel="stylesheet" href="/static/css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <i class="fas fa-store"></i>
+                <span>MCL Generator</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="#/" class="nav-link active" data-route="/">
+                    <i class="fas fa-tachometer-alt"></i> Dashboard
+                </a></li>
+                <li><a href="#/products" class="nav-link" data-route="/products">
+                    <i class="fas fa-box"></i> Products
+                </a></li>
+                <li><a href="#/generate" class="nav-link" data-route="/generate">
+                    <i class="fas fa-magic"></i> Generate
+                </a></li>
+                <li><a href="#/listings" class="nav-link" data-route="/listings">
+                    <i class="fas fa-list-alt"></i> Listings
+                </a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div id="page-content">
+                <!-- Dynamic content rendered by app.js -->
+            </div>
+        </main>
+
+        <!-- Toast notifications -->
+        <div id="toast-container"></div>
+
+        <!-- Loading overlay -->
+        <div id="loading-overlay" class="loading-overlay hidden">
+            <div class="spinner"></div>
+            <p>Generating listings...</p>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
